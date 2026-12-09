@@ -11,7 +11,7 @@ formats:
   - pdf
 
 python:
-  version: 3.11
+  version: 3.12
   install:
     - method: pip
       path: .

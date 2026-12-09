@@ -11,7 +11,7 @@ help:
 	@echo "Supported make targets:"
 	@echo "* all: does nothing"
 	@echo "* help: show this help"
-	@echo "* pipenv: sync dependencies to the pipenv (requires root)"
+	@echo "* pipenv: sync dependencies to the pipenv"
 	@echo "* format: format code"
 	@echo "* test: run unittests"
 	@echo "* pylint: run pylint"
@@ -76,10 +76,7 @@ check_pylint:
 		"
 
 .PHONY: check
-check:
-	$(MAKE) check_format
-	$(MAKE) check_coverage
-	$(MAKE) check_pylint
+check: check_format check_coverage check_pylint
 
 .PHONY: build
 build:

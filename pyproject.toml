@@ -14,7 +14,7 @@ maintainers = [
 ]
 description = "FAI script integration lib"
 readme = "README.rst"
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 license = {text = "MIT" }
 classifiers = [
     "Programming Language :: Python :: 3",
@@ -54,7 +54,7 @@ show_contexts = true
 based_on_style = "pep8"
 
 [tool.pylint.main]
-py-version = "3.11"
+py-version = "3.12"
 ignore = ["_version.py"]
 
 fail-on = []
