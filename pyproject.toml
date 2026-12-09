@@ -15,7 +15,7 @@ maintainers = [
 description = "FAI script integration lib"
 readme = "README.rst"
 requires-python = ">=3.12"
-license = {text = "MIT" }
+license = "MIT"
 classifiers = [
     "Programming Language :: Python :: 3",
     "License :: OSI Approved :: MIT License",

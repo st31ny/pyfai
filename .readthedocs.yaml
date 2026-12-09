@@ -12,12 +12,13 @@ formats:
 
 python:
   install:
-    - method: pip
-      path: .
-      extra_requirements:
-        - dev
+    - requirements: docs/requirements.txt
 
 build:
   os: ubuntu-lts-latest
   tools: 
     python: "3.12"
+  jobs:
+    pre_install:
+      - pip install pipenv
+      - pipenv requirements --dev > docs/requirements.txt
